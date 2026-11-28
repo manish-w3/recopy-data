@@ -1,16 +1,7 @@
 {
   "images": [
    
-    {
-      "id": "status_002",
-      "title": "Ultra-realistic 8K square dp",
-      "description": "Ultra-realistic 8K square (1:1) winter portrait of a handsome man which is in reference image sitting on a snowy rock, wearing a premium beige puffer jacket, white sweater, loose black trousers, white sneakers, and silver wristwatch.",
-      "isLocked": true,
-      "created_at": "2026-11-28T00:00:00",
-      "image_url": "https://ik.imagekit.io/ranjan2026/Square%20(1:1)/03.webp?updatedAt=1795872478783",
-      "prompt": "Ultra-realistic 8K square (1:1) winter portrait of a handsome man which is in reference image sitting on a snowy rock, wearing a premium beige puffer jacket, white sweater, loose black trousers, white sneakers, and silver wristwatch. Legs straight and uncrossed, both feet visible, looking directly at the camera. Stunning realistic snow-covered mountains, pine trees, blue sky, bright natural daylight. At the top, add bold white "2026" countdown typography with 6 rising and 7 emerging below, plus small text "A NEW VERSION AHEAD..". Clean icy typography, no golden glow, premium DSLR photography, natural skin texture, cinematic color grading.",
-      "tags": ["Nature", "Winter"]
-    },
+    
     {
       "id": "status_001",
       "title": "Ultra Realistic 8K Profile Picture",
