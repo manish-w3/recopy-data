@@ -89,6 +89,28 @@
       "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91",
       "prompt": "A premium studio fashion photograph with professional studio lighting, detailed textures, elegant composition, and a luxury editorial aesthetic.",
       "tags": ["Fashion", "Studio"]
+    },
+
+    {
+      "id": "home_002",
+      "title": "Luxury Studio",
+      "description": "A premium studio fashion photograph featuring elegant composition and beautifully detailed textures.",
+      "isLocked": false,
+      "created_at": "2026-11-23T00:00:00",
+      "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91",
+      "prompt": "A premium studio fashion photograph with professional studio lighting, detailed textures, elegant composition, and a luxury editorial aesthetic.",
+      "tags": ["Fashion", "Studio"]
+    },
+
+    {
+      "id": "home_001",
+      "title": "Luxury Studio",
+      "description": "A premium studio fashion photograph featuring elegant composition and beautifully detailed textures.",
+      "isLocked": false,
+      "created_at": "2026-11-23T00:00:00",
+      "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91",
+      "prompt": "A premium studio fashion photograph with professional studio lighting, detailed textures, elegant composition, and a luxury editorial aesthetic.",
+      "tags": ["Fashion", "Studio"]
     }
     
     
