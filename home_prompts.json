@@ -104,13 +104,13 @@
 
     {
       "id": "home_001",
-      "title": "Luxury Studio",
-      "description": "A premium studio fashion photograph featuring elegant composition and beautifully detailed textures.",
+      "title": "Ultra-realistic 8K DSLR cinematic",
+      "description": "Ultra-realistic 8K DSLR cinematic 9:16 square portrait of a handsome young man which is in reference image with short",
       "isLocked": false,
-      "created_at": "2026-11-23T00:00:00",
-      "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91",
-      "prompt": "A premium studio fashion photograph with professional studio lighting, detailed textures, elegant composition, and a luxury editorial aesthetic.",
-      "tags": ["Fashion", "Studio"]
+      "created_at": "2026-12-01T00:00:00",
+      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/07.webp?updatedAt=1795872603305",
+      "prompt": "Ultra-realistic 8K DSLR cinematic 1:1 square portrait of a handsome young man which is in reference image with short, neatly styled, naturally wavy black hair and a well-groomed beard, looking directly into the camera with a calm, confident expression. Wearing a premium black button-down shirt with top buttons open and sleeves slightly rolled up, tailored white trousers, and a modern black smartwatch on his left wrist. Elegantly holding a large, luxurious bouquet of vibrant red and deep pink roses with soft green eucalyptus leaves, wrapped in elegant black paper with a red satin bow. Sophisticated modern interior with a tall black-framed glass door, luxurious dark charcoal curtains, and subtle warm lighting. Professional 85mm DSLR photography, f/1.8, sharp facial details, crystal-clear face, realistic skin texture, creamy background bokeh, soft natural side lighting, premium cinematic color grading. Short stylish hairstyle, natural proportions, no face blur, no text, no watermark.",
+      "tags": ["Fashion"]
     }
     
     
