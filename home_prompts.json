@@ -72,34 +72,34 @@
     },
     {
       "id": "home_004",
-      "title": "Natural Beauty",
-      "description": "A beautiful natural-light portrait with minimal styling and a calm, effortless atmosphere.",
+      "title": "Ultra-realistic 4K full-body portrait ",
+      "description": "Ultra-realistic 4K full-body portrait of a handsome young man which is in reference image with stylish black hair and a neatly trimmed beard,",
       "isLocked": true,
-      "created_at": "2026-11-23T00:00:00",
-      "image_url": "https://images.unsplash.com/photo-1517841905240-472988babdf9",
-      "prompt": "A beautiful natural light portrait with soft daylight, minimal styling, realistic skin details, and a calm aesthetic atmosphere.",
-      "tags": ["Portrait", "Natural"]
+      "created_at": "2026-12-01T00:00:00",
+      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/12.webp?updatedAt=1795872628782",
+      "prompt": "Ultra-realistic 4K full-body portrait of a handsome young man which is in reference image with stylish black hair and a neatly trimmed beard, sitting naturally on a glossy black luxury BMW. Wearing a pastel blue ribbed polo shirt, slightly loose white trousers, white logo cap, matching white sneakers and a luxury wristwatch. Both hands relaxed near his lap, looking directly at the camera. Modern upscale building in the background, soft daylight, premium DSLR photography, realistic details, cinematic luxury aesthetic. Entire body, both feet, shoes and car clearly visible. No cropping. 1:1 square ratio.",
+      "tags": ["Portrait"]
     },
     {
       "id": "home_003",
-      "title": "Luxury Studio",
-      "description": "A premium studio fashion photograph featuring elegant composition and beautifully detailed textures.",
+      "title": "Ultra-realistic 8K",
+      "description": "Ultra-realistic 8K (9:16) full-body portrait of a handsome young man which is in reference image with naturally styled black hair and a neatly trimmed beard, ",
       "isLocked": false,
-      "created_at": "2026-11-23T00:00:00",
-      "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91",
-      "prompt": "A premium studio fashion photograph with professional studio lighting, detailed textures, elegant composition, and a luxury editorial aesthetic.",
-      "tags": ["Fashion", "Studio"]
+      "created_at": "2026-12-01T00:00:00",
+      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/11.webp?updatedAt=1795872628760",
+      "prompt": "Ultra-realistic 8K (9:16) full-body portrait of a handsome young man which is in reference image with naturally styled black hair and a neatly trimmed beard, sitting on a fallen wooden log, looking directly at the camera. Wearing an open dark green-brown checkered flannel shirt, plain white T-shirt, charcoal-grey trousers, white sneakers, and a black wristwatch. Background features a vintage green-and-cream camper van, large tree, small campfire, misty meadow, and beautiful large yellow and purple wildflowers. Both feet fully visible, no cropping. Cinematic morning light, premium DSLR photography, realistic details.",
+      "tags": ["Fashion"]
     },
 
     {
       "id": "home_002",
-      "title": "Luxury Studio",
-      "description": "A premium studio fashion photograph featuring elegant composition and beautifully detailed textures.",
+      "title": "Ultra-realistic 8K DSLR",
+      "description": "Ultra-realistic 8K DSLR full-body portrait of a handsome young man which is in reference image standing in a lush green grassy field, both arms stretched wide open horizontally,",
       "isLocked": false,
-      "created_at": "2026-11-23T00:00:00",
-      "image_url": "https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91",
-      "prompt": "A premium studio fashion photograph with professional studio lighting, detailed textures, elegant composition, and a luxury editorial aesthetic.",
-      "tags": ["Fashion", "Studio"]
+      "created_at": "2026-12-01T00:00:00",
+      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/08.webp?updatedAt=1795872701348",
+      "prompt": "Ultra-realistic 8K DSLR full-body portrait of a handsome young man which is in reference image standing in a lush green grassy field, both arms stretched wide open horizontally, looking directly at the camera. Wearing a premium dark black puffer jacket over a white high-neck sweater, loose black trousers, and white sneakers. Dramatic turquoise-blue cloudy sky, distant trees, natural daylight, cinematic atmosphere, realistic skin texture, sharp facial details, professional photography. Full body visible, natural pose, 1:1 square composition. No text, watermark, graphics, or extra people.",
+      "tags": ["Fashion"]
     },
 
     {
