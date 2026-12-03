@@ -66,13 +66,12 @@
 
     {
       "id": "home_001",
-      "title": "Ultra-realistic 8K DSLR cinematic",
-      "description": "Ultra-realistic 8K DSLR cinematic 9:16 square portrait of a handsome young man which is in reference image with short",
+      "title": "Create an ultra-realistic 4K",
+      "description": "Create an ultra-realistic 4K vertical 9:16 premium fashion collage featuring a completely different",
       "isLocked": false,
-      "created_at": "2026-12-01T00:00:00",
-      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/07.webp?updatedAt=1795872603305",
-      "prompt": "Ultra-realistic 8K DSLR cinematic 1:1 square portrait of a handsome young man which is in reference image with short, neatly styled, naturally wavy black hair and a well-groomed beard, looking directly into the camera with a calm, confident expression. Wearing a premium black button-down shirt with top buttons open and sleeves slightly rolled up, tailored white trousers, and a modern black smartwatch on his left wrist. Elegantly holding a large, luxurious bouquet of vibrant red and deep pink roses with soft green eucalyptus leaves, wrapped in elegant black paper with a red satin bow. Sophisticated modern interior with a tall black-framed glass door, luxurious dark charcoal curtains, and subtle warm lighting. Professional 85mm DSLR photography, f/1.8, sharp facial details, crystal-clear face, realistic skin texture, creamy background bokeh, soft natural side lighting, premium cinematic color grading. Short stylish hairstyle, natural proportions, no face blur, no text, no watermark.",
-      "tags": ["Fashion"]
+      "created_at": "2026-12-02T00:00:00",
+      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/01.webp",
+      "prompt": "Create an ultra-realistic 4K vertical 9:16 premium fashion collage featuring a completely different, naturally beautiful young Indian woman with a fresh, original face. Show her in three different attractive poses, maintaining exactly the same new face in all three portraits. Elegant mint-green designer saree with heavy golden embroidery, luxurious ruby-stone diamond jewellery, matching earrings, necklace and bracelet, long silky wavy black hair decorated with red roses, small bindi and elegant makeup. Create a beautiful white floral background with vibrant pink bougainvillea, roses, green leaves, soft watercolor splashes and premium artistic effects. Three portraits should have different natural expressions and poses. Add stylish handwritten text "Add yours" at the upper right and large elegant red cursive "Maya" with a crown and heart at the bottom right. Professional magazine-style composition, realistic photography, beautiful lighting, sharp details, premium finishing. Completely replace the original girl": ["Fashion"]
     }
     
     
