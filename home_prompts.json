@@ -55,12 +55,13 @@
 
     {
       "id": "home_002",
-      "title": "Ultra-realistic 8K DSLR",
-      "description": "Ultra-realistic 8K DSLR full-body portrait of a handsome young man which is in reference image standing in a lush green grassy field, both arms stretched wide open horizontally,",
+      "title": "Waist-up mixed-media portrait",
+      "description": "Waist-up mixed-media portrait of a young South Asian woman wearing a peach linen saree and dark blouse,",
       "isLocked": false,
-      "created_at": "2026-12-01T00:00:00",
-      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/08.webp?updatedAt=1795872701348",
-      "prompt": "Ultra-realistic 8K DSLR full-body portrait of a handsome young man which is in reference image standing in a lush green grassy field, both arms stretched wide open horizontally, looking directly at the camera. Wearing a premium dark black puffer jacket over a white high-neck sweater, loose black trousers, and white sneakers. Dramatic turquoise-blue cloudy sky, distant trees, natural daylight, cinematic atmosphere, realistic skin texture, sharp facial details, professional photography. Full body visible, natural pose, 1:1 square composition. No text, watermark, graphics, or extra people.",
+      "created_at": "2026-12-02T00:00:00",
+      "image_url": "https://ik.imagekit.io/ranjan2026/Portrait%20(9:16)/02.webp",
+      "prompt": "
+Waist-up mixed-media portrait of a young South Asian woman wearing a peach linen saree and dark blouse, with long wavy hair, a bindi, pendant, oxidized jhumka earrings, and dark bangles. The central figure is in warm color, set against a seamless collage of seven overlapping black-and-white portraits of the same woman. Include a soft white-blossom branch in the top-left corner. Cinematic, slightly vintage aesthetic.Use case: Editorial art, gallery print, and social-post visuals. No UI or text.",
       "tags": ["Fashion"]
     },
 
